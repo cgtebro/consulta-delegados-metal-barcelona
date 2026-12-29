@@ -1,0 +1,1 @@
+# consulta-delegados-metal-barcelona
