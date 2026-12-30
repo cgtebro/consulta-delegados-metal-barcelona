@@ -1,0 +1,19 @@
+{
+  "name": "Consulta delegados/as · CGT Metal de Barcelona",
+  "short_name": "Consulta Metal",
+  "description": "Tablas salariales, licencias, calendarios y convenios de Industria y Comercio del Metal de Barcelona.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141416",
+  "theme_color": "#141416",
+  "icons": [
+    {
+      "src": "icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
