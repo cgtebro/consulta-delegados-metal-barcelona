@@ -551,9 +551,9 @@
           <span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>
           <span class="texto"><span class="titulo">Formulario de afiliación</span><span class="detalle">Alta en CGT Metall BCN, en línea.</span><span class="meta"><span class="chip">En línea</span></span></span>
         </a>
-        <a class="doc ancho" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1Dhgdswb8rNxMVEvN1hNcqD1CGnZUfYdW" data-claves="carpeta drive documentos todo completo">
+        <a class="doc ancho" href="#" id="carpeta-completa" data-claves="carpeta drive documentos todo completo">
           <span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
-          <span class="texto"><span class="titulo">Carpeta completa de documentos</span><span class="detalle">Todos los documentos juntos en Drive, en solo lectura.</span><span class="meta"><span class="chip">Drive</span></span></span>
+          <span class="texto"><span class="titulo">Carpeta completa de documentos</span><span class="detalle">Acceso exclusivo delegados/as CGT.</span><span class="meta"><span class="chip">Con código</span></span></span>
         </a>
       </div>
     </section>
@@ -973,5 +973,5 @@
   });
 })();
 </script>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script><script>(function(){var H="70d7f7934e65942d141d673921844b3f4b44fb82a92c4477aaef8b1def3f18af",U="https://drive.google.com/drive/folders/1Dhgdswb8rNxMVEvN1hNcqD1CGnZUfYdW";function abrir(){window.open(U,"_blank","noopener");}document.getElementById("carpeta-completa").addEventListener("click",function(e){e.preventDefault();if(localStorage.getItem("carpeta-completa-ok")==="1"){abrir();return;}var c=prompt("Acceso exclusivo delegados/as CGT\nIntroduce el código:");if(c===null)return;c=c.trim();crypto.subtle.digest("SHA-256",new TextEncoder().encode(c)).then(function(b){var x=Array.from(new Uint8Array(b)).map(function(v){return v.toString(16).padStart(2,"0");}).join("");if(x===H){localStorage.setItem("carpeta-completa-ok","1");abrir();}else{alert("Código no correcto.");}});});})();</script></body>
 </html>
